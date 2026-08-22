@@ -26,7 +26,9 @@ function seedStore(): Store {
 const globalStore = globalThis as typeof globalThis & { __rivetVideoStore?: Store };
 
 function getStore(): Store {
-  if (!globalStore.__rivetVideoStore) {
+  const expectedUrl = (catalog.videos[0] as SocialVideo | undefined)?.url;
+  const existing = globalStore.__rivetVideoStore;
+  if (!existing || existing.videos.get("vid-01")?.url !== expectedUrl) {
     globalStore.__rivetVideoStore = seedStore();
   }
   return globalStore.__rivetVideoStore;

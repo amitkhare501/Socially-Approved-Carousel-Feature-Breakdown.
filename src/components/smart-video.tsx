@@ -47,7 +47,6 @@ export function SmartVideo({
     return () => {
       video.pause();
       video.removeAttribute("src");
-      video.load();
     };
   }, [mounted, src]);
 
@@ -100,7 +99,9 @@ export function SmartVideo({
         onLoadStart={() => setStatus("loading")}
         onCanPlay={() => setStatus("ready")}
         onPlaying={() => setStatus("ready")}
-        onError={() => setStatus("error")}
+        onError={() => {
+          if (videoRef.current?.getAttribute("src")) setStatus("error");
+        }}
         onEnded={onEnded}
         onTimeUpdate={(event) => {
           const el = event.currentTarget;
