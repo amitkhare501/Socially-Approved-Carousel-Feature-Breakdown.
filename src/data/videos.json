@@ -1,0 +1,823 @@
+{
+  "videos": [
+    {
+      "id": "vid-01",
+      "title": "2.5L before noon. Non-negotiable.",
+      "description": "Week 3 of the gallon challenge and the handle still feels new. No leaks in the gym bag.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "poster": "https://images.pexels.com/photos/416778/pexels-photo-416778.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Aarav Mehta",
+      "handle": "aarav.lifts",
+      "likes": 40,
+      "shares": 3,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-02",
+      "title": "Finally a bottle that survives leg day.",
+      "description": "Took this through a 90-minute session and a packed metro ride. Still ice-cold.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "poster": "https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Mia Kapoor",
+      "handle": "mia.moves",
+      "likes": 57,
+      "shares": 8,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-2-1",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T14:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-03",
+      "title": "Hydration check from the locker room.",
+      "description": "The time marks are petty in the best way. I actually finish the bottle now.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "poster": "https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Rohan Shah",
+      "handle": "rohan.runs",
+      "likes": 74,
+      "shares": 13,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-3-1",
+          "author": "Tara",
+          "text": "The handle sold me.",
+          "createdAt": "2026-08-22T13:39:36.607Z"
+        },
+        {
+          "id": "c-3-2",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T10:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-04",
+      "title": "The only accessory I actually use daily.",
+      "description": "Heavy enough to feel serious, light enough to walk around with between sets.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "poster": "https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Leah D'Souza",
+      "handle": "leah.trains",
+      "likes": 91,
+      "shares": 18,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-4-1",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T12:39:36.607Z"
+        },
+        {
+          "id": "c-4-2",
+          "author": "Isha",
+          "text": "Wearing this to every session now.",
+          "createdAt": "2026-08-22T08:39:36.607Z"
+        },
+        {
+          "id": "c-4-3",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T04:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-05",
+      "title": "Carry handle = game changer for commute.",
+      "description": "Got tired of 500ml bottles that disappear in two sips. This is the move.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+      "poster": "https://images.pexels.com/photos/2294361/pexels-photo-2294361.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Kabir Singh",
+      "handle": "kabir.strong",
+      "likes": 108,
+      "shares": 23,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-06",
+      "title": "Time markers keep me honest at work.",
+      "description": "Looks good on the desk, works harder in the gym. That’s the whole brief.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "poster": "https://images.pexels.com/photos/2261477/pexels-photo-2261477.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Ananya Rao",
+      "handle": "ananya.sweat",
+      "likes": 125,
+      "shares": 28,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-6-1",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T10:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-07",
+      "title": "Post-PR chug. This thing is a tank.",
+      "description": "Week 3 of the gallon challenge and the handle still feels new. No leaks in the gym bag.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "poster": "https://images.pexels.com/photos/3838389/pexels-photo-3838389.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Dev Patel",
+      "handle": "dev.daily",
+      "likes": 142,
+      "shares": 33,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-7-1",
+          "author": "Neha",
+          "text": "Need this in matte black.",
+          "createdAt": "2026-08-22T09:39:36.607Z"
+        },
+        {
+          "id": "c-7-2",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T02:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-08",
+      "title": "Matched my bag. Matched my volume.",
+      "description": "Took this through a 90-minute session and a packed metro ride. Still ice-cold.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "poster": "https://images.pexels.com/photos/6551415/pexels-photo-6551415.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Sara Khan",
+      "handle": "sara.form",
+      "likes": 159,
+      "shares": 38,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-8-1",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T08:39:36.607Z"
+        },
+        {
+          "id": "c-8-2",
+          "author": "Tara",
+          "text": "The handle sold me.",
+          "createdAt": "2026-08-22T00:39:36.607Z"
+        },
+        {
+          "id": "c-8-3",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-21T16:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-09",
+      "title": "Cold water hits different at 6am.",
+      "description": "The time marks are petty in the best way. I actually finish the bottle now.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "poster": "https://images.pexels.com/photos/7674485/pexels-photo-7674485.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Ishaan Gupta",
+      "handle": "ishaan.hydrate",
+      "likes": 176,
+      "shares": 43,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-10",
+      "title": "One bottle. Whole training block.",
+      "description": "Heavy enough to feel serious, light enough to walk around with between sets.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+      "poster": "https://images.pexels.com/photos/3768916/pexels-photo-3768916.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Priya Nair",
+      "handle": "priya.power",
+      "likes": 193,
+      "shares": 48,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-10-1",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T06:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-11",
+      "title": "Stopped buying plastic. Started this.",
+      "description": "Got tired of 500ml bottles that disappear in two sips. This is the move.",
+      "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "poster": "https://images.pexels.com/photos/3823039/pexels-photo-3823039.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Noah Fernandes",
+      "handle": "noah.reps",
+      "likes": 210,
+      "shares": 5,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-11-1",
+          "author": "Isha",
+          "text": "Wearing this to every session now.",
+          "createdAt": "2026-08-22T05:39:36.607Z"
+        },
+        {
+          "id": "c-11-2",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-21T18:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-12",
+      "title": "If it fits in the rack, I’m drinking.",
+      "description": "Looks good on the desk, works harder in the gym. That’s the whole brief.",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "poster": "https://images.pexels.com/photos/4498151/pexels-photo-4498151.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Zara Ali",
+      "handle": "zara.core",
+      "likes": 227,
+      "shares": 10,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-12-1",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T04:39:36.607Z"
+        },
+        {
+          "id": "c-12-2",
+          "author": "Neha",
+          "text": "Need this in matte black.",
+          "createdAt": "2026-08-21T16:39:36.607Z"
+        },
+        {
+          "id": "c-12-3",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-21T04:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-13",
+      "title": "2.5L before noon. Non-negotiable.",
+      "description": "Week 3 of the gallon challenge and the handle still feels new. No leaks in the gym bag.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "poster": "https://images.pexels.com/photos/6455300/pexels-photo-6455300.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Aarav Mehta",
+      "handle": "aarav.lifts",
+      "likes": 244,
+      "shares": 15,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-14",
+      "title": "Finally a bottle that survives leg day.",
+      "description": "Took this through a 90-minute session and a packed metro ride. Still ice-cold.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "poster": "https://images.pexels.com/photos/863988/pexels-photo-863988.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Mia Kapoor",
+      "handle": "mia.moves",
+      "likes": 261,
+      "shares": 20,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-14-1",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T14:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-15",
+      "title": "Hydration check from the locker room.",
+      "description": "The time marks are petty in the best way. I actually finish the bottle now.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "poster": "https://images.pexels.com/photos/1092878/pexels-photo-1092878.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Rohan Shah",
+      "handle": "rohan.runs",
+      "likes": 278,
+      "shares": 25,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-15-1",
+          "author": "Tara",
+          "text": "The handle sold me.",
+          "createdAt": "2026-08-22T13:39:36.607Z"
+        },
+        {
+          "id": "c-15-2",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T10:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-16",
+      "title": "The only accessory I actually use daily.",
+      "description": "Heavy enough to feel serious, light enough to walk around with between sets.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "poster": "https://images.pexels.com/photos/1229356/pexels-photo-1229356.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Leah D'Souza",
+      "handle": "leah.trains",
+      "likes": 295,
+      "shares": 30,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-16-1",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T12:39:36.607Z"
+        },
+        {
+          "id": "c-16-2",
+          "author": "Isha",
+          "text": "Wearing this to every session now.",
+          "createdAt": "2026-08-22T08:39:36.607Z"
+        },
+        {
+          "id": "c-16-3",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T04:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-17",
+      "title": "Carry handle = game changer for commute.",
+      "description": "Got tired of 500ml bottles that disappear in two sips. This is the move.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+      "poster": "https://images.pexels.com/photos/1431282/pexels-photo-1431282.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Kabir Singh",
+      "handle": "kabir.strong",
+      "likes": 312,
+      "shares": 35,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-18",
+      "title": "Time markers keep me honest at work.",
+      "description": "Looks good on the desk, works harder in the gym. That’s the whole brief.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "poster": "https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Ananya Rao",
+      "handle": "ananya.sweat",
+      "likes": 329,
+      "shares": 40,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-18-1",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T10:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-19",
+      "title": "Post-PR chug. This thing is a tank.",
+      "description": "Week 3 of the gallon challenge and the handle still feels new. No leaks in the gym bag.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "poster": "https://images.pexels.com/photos/2204196/pexels-photo-2204196.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Dev Patel",
+      "handle": "dev.daily",
+      "likes": 346,
+      "shares": 45,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-19-1",
+          "author": "Neha",
+          "text": "Need this in matte black.",
+          "createdAt": "2026-08-22T09:39:36.607Z"
+        },
+        {
+          "id": "c-19-2",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T02:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-20",
+      "title": "Matched my bag. Matched my volume.",
+      "description": "Took this through a 90-minute session and a packed metro ride. Still ice-cold.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "poster": "https://images.pexels.com/photos/2294363/pexels-photo-2294363.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Sara Khan",
+      "handle": "sara.form",
+      "likes": 363,
+      "shares": 50,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-20-1",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T08:39:36.607Z"
+        },
+        {
+          "id": "c-20-2",
+          "author": "Tara",
+          "text": "The handle sold me.",
+          "createdAt": "2026-08-22T00:39:36.607Z"
+        },
+        {
+          "id": "c-20-3",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-21T16:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-21",
+      "title": "Cold water hits different at 6am.",
+      "description": "The time marks are petty in the best way. I actually finish the bottle now.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "poster": "https://images.pexels.com/photos/2827392/pexels-photo-2827392.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Ishaan Gupta",
+      "handle": "ishaan.hydrate",
+      "likes": 380,
+      "shares": 7,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-22",
+      "title": "One bottle. Whole training block.",
+      "description": "Heavy enough to feel serious, light enough to walk around with between sets.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+      "poster": "https://images.pexels.com/photos/3076509/pexels-photo-3076509.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Priya Nair",
+      "handle": "priya.power",
+      "likes": 397,
+      "shares": 12,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-22-1",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T06:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-23",
+      "title": "Stopped buying plastic. Started this.",
+      "description": "Got tired of 500ml bottles that disappear in two sips. This is the move.",
+      "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "poster": "https://images.pexels.com/photos/3490348/pexels-photo-3490348.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Noah Fernandes",
+      "handle": "noah.reps",
+      "likes": 414,
+      "shares": 17,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-23-1",
+          "author": "Isha",
+          "text": "Wearing this to every session now.",
+          "createdAt": "2026-08-22T05:39:36.607Z"
+        },
+        {
+          "id": "c-23-2",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-21T18:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-24",
+      "title": "If it fits in the rack, I’m drinking.",
+      "description": "Looks good on the desk, works harder in the gym. That’s the whole brief.",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "poster": "https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Zara Ali",
+      "handle": "zara.core",
+      "likes": 431,
+      "shares": 22,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-24-1",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T04:39:36.607Z"
+        },
+        {
+          "id": "c-24-2",
+          "author": "Neha",
+          "text": "Need this in matte black.",
+          "createdAt": "2026-08-21T16:39:36.607Z"
+        },
+        {
+          "id": "c-24-3",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-21T04:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-25",
+      "title": "2.5L before noon. Non-negotiable.",
+      "description": "Week 3 of the gallon challenge and the handle still feels new. No leaks in the gym bag.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "poster": "https://images.pexels.com/photos/3822668/pexels-photo-3822668.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Aarav Mehta",
+      "handle": "aarav.lifts",
+      "likes": 448,
+      "shares": 27,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-26",
+      "title": "Finally a bottle that survives leg day.",
+      "description": "Took this through a 90-minute session and a packed metro ride. Still ice-cold.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "poster": "https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Mia Kapoor",
+      "handle": "mia.moves",
+      "likes": 45,
+      "shares": 32,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-26-1",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T14:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-27",
+      "title": "Hydration check from the locker room.",
+      "description": "The time marks are petty in the best way. I actually finish the bottle now.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "poster": "https://images.pexels.com/photos/4398885/pexels-photo-4398885.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Rohan Shah",
+      "handle": "rohan.runs",
+      "likes": 62,
+      "shares": 37,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-27-1",
+          "author": "Tara",
+          "text": "The handle sold me.",
+          "createdAt": "2026-08-22T13:39:36.607Z"
+        },
+        {
+          "id": "c-27-2",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T10:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-28",
+      "title": "The only accessory I actually use daily.",
+      "description": "Heavy enough to feel serious, light enough to walk around with between sets.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "poster": "https://images.pexels.com/photos/4498606/pexels-photo-4498606.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Leah D'Souza",
+      "handle": "leah.trains",
+      "likes": 79,
+      "shares": 42,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-28-1",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T12:39:36.607Z"
+        },
+        {
+          "id": "c-28-2",
+          "author": "Isha",
+          "text": "Wearing this to every session now.",
+          "createdAt": "2026-08-22T08:39:36.607Z"
+        },
+        {
+          "id": "c-28-3",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T04:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-29",
+      "title": "Carry handle = game changer for commute.",
+      "description": "Got tired of 500ml bottles that disappear in two sips. This is the move.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+      "poster": "https://images.pexels.com/photos/4753896/pexels-photo-4753896.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Kabir Singh",
+      "handle": "kabir.strong",
+      "likes": 96,
+      "shares": 47,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-30",
+      "title": "Time markers keep me honest at work.",
+      "description": "Looks good on the desk, works harder in the gym. That’s the whole brief.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "poster": "https://images.pexels.com/photos/5327532/pexels-photo-5327532.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Ananya Rao",
+      "handle": "ananya.sweat",
+      "likes": 113,
+      "shares": 4,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-30-1",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T10:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-31",
+      "title": "Post-PR chug. This thing is a tank.",
+      "description": "Week 3 of the gallon challenge and the handle still feels new. No leaks in the gym bag.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "poster": "https://images.pexels.com/photos/6455518/pexels-photo-6455518.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Dev Patel",
+      "handle": "dev.daily",
+      "likes": 130,
+      "shares": 9,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-31-1",
+          "author": "Neha",
+          "text": "Need this in matte black.",
+          "createdAt": "2026-08-22T09:39:36.607Z"
+        },
+        {
+          "id": "c-31-2",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T02:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-32",
+      "title": "Matched my bag. Matched my volume.",
+      "description": "Took this through a 90-minute session and a packed metro ride. Still ice-cold.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "poster": "https://images.pexels.com/photos/7991578/pexels-photo-7991578.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Sara Khan",
+      "handle": "sara.form",
+      "likes": 147,
+      "shares": 14,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-32-1",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-22T08:39:36.607Z"
+        },
+        {
+          "id": "c-32-2",
+          "author": "Tara",
+          "text": "The handle sold me.",
+          "createdAt": "2026-08-22T00:39:36.607Z"
+        },
+        {
+          "id": "c-32-3",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-21T16:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-33",
+      "title": "Cold water hits different at 6am.",
+      "description": "The time marks are petty in the best way. I actually finish the bottle now.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "poster": "https://images.pexels.com/photos/4753986/pexels-photo-4753986.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Ishaan Gupta",
+      "handle": "ishaan.hydrate",
+      "likes": 164,
+      "shares": 19,
+      "product": "Rivet 2.5L Steel Gallon",
+      "comments": []
+    },
+    {
+      "id": "vid-34",
+      "title": "One bottle. Whole training block.",
+      "description": "Heavy enough to feel serious, light enough to walk around with between sets.",
+      "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+      "poster": "https://images.pexels.com/photos/6455517/pexels-photo-6455517.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Priya Nair",
+      "handle": "priya.power",
+      "likes": 181,
+      "shares": 24,
+      "product": "Rivet Daily Sipper",
+      "comments": [
+        {
+          "id": "c-34-1",
+          "author": "Vikram",
+          "text": "Does it fit a car cup holder?",
+          "createdAt": "2026-08-22T06:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-35",
+      "title": "Stopped buying plastic. Started this.",
+      "description": "Got tired of 500ml bottles that disappear in two sips. This is the move.",
+      "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "poster": "https://images.pexels.com/photos/176782/pexels-photo-176782.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Noah Fernandes",
+      "handle": "noah.reps",
+      "likes": 198,
+      "shares": 29,
+      "product": "Rivet Strap Pack",
+      "comments": [
+        {
+          "id": "c-35-1",
+          "author": "Isha",
+          "text": "Wearing this to every session now.",
+          "createdAt": "2026-08-22T05:39:36.607Z"
+        },
+        {
+          "id": "c-35-2",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-21T18:39:36.607Z"
+        }
+      ]
+    },
+    {
+      "id": "vid-36",
+      "title": "If it fits in the rack, I’m drinking.",
+      "description": "Looks good on the desk, works harder in the gym. That’s the whole brief.",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "poster": "https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg?auto=compress&cs=tinysrgb&h=1280&w=720",
+      "author": "Zara Ali",
+      "handle": "zara.core",
+      "likes": 215,
+      "shares": 34,
+      "product": "Rivet Shaker",
+      "comments": [
+        {
+          "id": "c-36-1",
+          "author": "Omar",
+          "text": "Link?",
+          "createdAt": "2026-08-22T04:39:36.607Z"
+        },
+        {
+          "id": "c-36-2",
+          "author": "Neha",
+          "text": "Need this in matte black.",
+          "createdAt": "2026-08-21T16:39:36.607Z"
+        },
+        {
+          "id": "c-36-3",
+          "author": "Arjun",
+          "text": "How many ml is the small one?",
+          "createdAt": "2026-08-21T04:39:36.607Z"
+        }
+      ]
+    }
+  ]
+}
