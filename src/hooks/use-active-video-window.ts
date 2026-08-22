@@ -8,8 +8,11 @@ export function useActiveVideoWindow(
   rootRef: RefObject<HTMLElement | null>,
   enabled: boolean,
   maxActive = 8,
+  initialIds: string[] = [],
 ) {
-  const [activeIds, setActiveIds] = useState<Set<string>>(new Set());
+  const [activeIds, setActiveIds] = useState<Set<string>>(
+    () => new Set(initialIds.slice(0, maxActive)),
+  );
 
   useEffect(() => {
     if (!enabled) return;

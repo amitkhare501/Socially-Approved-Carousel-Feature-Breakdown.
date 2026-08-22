@@ -1,7 +1,18 @@
 import { SiteHeader } from "@/components/site-header";
 import { SociallyApproved } from "@/components/socially-approved";
+import { listVideos } from "@/lib/video-store";
 
-export default function Home() {
+export default async function Home({
+  searchParams,
+}: {
+  searchParams: Promise<{ v?: string }>;
+}) {
+  const videos = listVideos();
+  const params = await searchParams;
+  const deepIndex = params.v
+    ? videos.findIndex((video) => video.id === params.v)
+    : -1;
+
   return (
     <div className="flex min-h-full flex-1 flex-col bg-[#f6f1e8] text-zinc-950">
       <SiteHeader />
@@ -46,7 +57,10 @@ export default function Home() {
         </section>
 
         <div id="socially-approved">
-          <SociallyApproved />
+          <SociallyApproved
+            initialVideos={videos}
+            initialOpenIndex={deepIndex >= 0 ? deepIndex : null}
+          />
         </div>
 
         <section id="shop" className="border-t border-zinc-200 py-16">

@@ -24,7 +24,12 @@ export function OuterCarousel({
   enabled,
 }: OuterCarouselProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
-  const activeIds = useActiveVideoWindow(scrollerRef, enabled, 8);
+  const activeIds = useActiveVideoWindow(
+    scrollerRef,
+    enabled,
+    8,
+    videos.slice(0, 8).map((video) => video.id),
+  );
 
   const scrollByCards = (direction: -1 | 1) => {
     const node = scrollerRef.current;

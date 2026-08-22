@@ -8,11 +8,21 @@ import { Button } from "@/components/ui/button";
 import { fetchVideos, readLikedIds, writeLikedIds } from "@/lib/client";
 import type { SocialVideo } from "@/lib/types";
 
-export function SociallyApproved() {
-  const [videos, setVideos] = useState<SocialVideo[]>([]);
-  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+type SociallyApprovedProps = {
+  initialVideos: SocialVideo[];
+  initialOpenIndex?: number | null;
+};
+
+export function SociallyApproved({
+  initialVideos,
+  initialOpenIndex = null,
+}: SociallyApprovedProps) {
+  const [videos, setVideos] = useState<SocialVideo[]>(initialVideos);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">(
+    initialVideos.length > 0 ? "ready" : "loading",
+  );
   const [muted, setMuted] = useState(true);
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(initialOpenIndex);
 
   const load = async (isRetry = false) => {
     if (isRetry) setStatus("loading");
@@ -31,7 +41,7 @@ export function SociallyApproved() {
       if (deepIndex >= 0) setOpenIndex(deepIndex);
       setStatus("ready");
     } catch {
-      setStatus("error");
+      if (videos.length === 0) setStatus("error");
     }
   };
 
@@ -45,21 +55,16 @@ export function SociallyApproved() {
           ...video,
           likedByMe: video.likedByMe || liked.has(video.id),
         }));
-        const deepLink = new URLSearchParams(window.location.search).get("v");
-        const deepIndex = deepLink
-          ? nextVideos.findIndex((video) => video.id === deepLink)
-          : -1;
         setVideos(nextVideos);
-        if (deepIndex >= 0) setOpenIndex(deepIndex);
         setStatus("ready");
       })
       .catch(() => {
-        if (!cancelled) setStatus("error");
+        if (!cancelled && initialVideos.length === 0) setStatus("error");
       });
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [initialVideos.length]);
 
   useEffect(() => {
     writeLikedIds(videos.filter((video) => video.likedByMe).map((video) => video.id));
