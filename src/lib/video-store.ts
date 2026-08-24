@@ -28,10 +28,12 @@ const globalStore = globalThis as typeof globalThis & { __rivetVideoStore?: Stor
 function getStore(): Store {
   const expectedUrl = (catalog.videos[0] as SocialVideo | undefined)?.url;
   const existing = globalStore.__rivetVideoStore;
-  if (!existing || existing.videos.get("vid-01")?.url !== expectedUrl) {
-    globalStore.__rivetVideoStore = seedStore();
+  if (existing && existing.videos.get("vid-01")?.url === expectedUrl) {
+    return existing;
   }
-  return globalStore.__rivetVideoStore;
+  const seeded = seedStore();
+  globalStore.__rivetVideoStore = seeded;
+  return seeded;
 }
 
 export function listVideos(userKey?: string): SocialVideo[] {
